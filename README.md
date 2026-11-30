@@ -5,10 +5,8 @@
 <table border="0">
   <tr>
     <td width="60%" valign="middle">
-      <img src="./assets/output/header-socials.svg" height="50%" alt="Section heading reading Socials, followed by links to Abhinav Puri's professional and social profiles."/><br/>
-      <a href="https://linkedin.com/in/abhinavpuriin"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn badge linking to Abhinav Puri's profile."/></a>
-      <a href="https://stackoverflow.com/users/30812312"><img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=flat-square&logo=stack-overflow&logoColor=white" alt="Stack Overflow badge linking to Abhinav Puri's profile."/></a>
-      <a href="https://x.com/abhinavpuri_x"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X badge linking to Abhinav Puri's X profile."/></a>
+      <img src="./assets/output/header-portfolio.svg" height="50%" alt="Portfolio section heading."/><br/>
+      <a href="https://abhinavpuri.in" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-abhinavpuri.in-2ea44f?style=flat-square" alt="Portfolio: abhinavpuri.in"/></a>
       <br/><br/><br/>
       <img src="./assets/output/header-coding-grounds.svg" height="50%" alt="Section heading reading Coding Grounds, followed by links to Abhinav Puri's programming profiles."/><br/>
       <a href="https://codolio.com/profile/abhinavpuri"><img src="https://img.shields.io/badge/Codolio-EA4335?style=flat-square&logoColor=white" alt="Codolio profile link for Abhinav Puri."/></a>
@@ -42,7 +40,6 @@
       <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron"/>
       <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black" alt="CatBoost"/>
       <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV"/>
       <img src="https://img.shields.io/badge/NetworkX-2C5D63?style=flat-square&logo=networkx&logoColor=white" alt="NetworkX"/>
       <img src="https://img.shields.io/badge/QuickML-6C63FF?style=flat-square&logoColor=white" alt="QuickML"/>
       <img src="https://img.shields.io/badge/Zoho_Catalyst-E42527?style=flat-square&logo=zoho&logoColor=white" alt="Zoho Catalyst"/>
@@ -76,6 +73,15 @@
     <img src="https://raw.githubusercontent.com/abhinavgitin/abhinavgitin/output/profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="GitHub statistics chart summarizing Abhinav Puri's contributions and activity."/>
     <img src="https://raw.githubusercontent.com/abhinavgitin/abhinavgitin/output/profile-summary-card-output/github_dark/4-productive-time.svg" width="49%" alt="GitHub chart showing the days and hours when Abhinav Puri codes most productively."/>
 </p>
+<!-- BEGIN 3D CONTRIB (trial) -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhinavgitin/abhinavgitin/output/profile-3d-contrib/profile-night-view.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhinavgitin/abhinavgitin/output/profile-3d-contrib/profile-green.svg"/>
+    <img src="https://raw.githubusercontent.com/abhinavgitin/abhinavgitin/output/profile-3d-contrib/profile-night-view.svg" width="100%" alt="Three-dimensional visualization of Abhinav Puri's GitHub contributions."/>
+  </picture>
+</p>
+<!-- END 3D CONTRIB (trial) -->
 <p align="center">
   <a href="https://codolio.com/profile/abhinavpuri" target="_blank">
       <img src="https://raw.githubusercontent.com/abhinavgitin/abhinavgitin/output/assets/output/dsa-stats.svg" width="100%" alt="Linked data structures and algorithms performance summary showing Abhinav Puri's problem-solving statistics."/>

@@ -56,6 +56,14 @@ jobs:
                       f.write(new_content)
           "
 
+      # BEGIN 3D CONTRIB (trial)
+      - name: Generate 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.SUMMARY_GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      # END 3D CONTRIB (trial)
+
       - name: Push all cards to output branch
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
