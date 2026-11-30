@@ -73,15 +73,6 @@
     <img src="https://raw.githubusercontent.com/abhinavgitin/abhinavgitin/output/profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="GitHub statistics chart summarizing Abhinav Puri's contributions and activity."/>
     <img src="https://raw.githubusercontent.com/abhinavgitin/abhinavgitin/output/profile-summary-card-output/github_dark/4-productive-time.svg" width="49%" alt="GitHub chart showing the days and hours when Abhinav Puri codes most productively."/>
 </p>
-<!-- BEGIN 3D CONTRIB (trial) -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhinavgitin/abhinavgitin/output/profile-3d-contrib/profile-night-view.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhinavgitin/abhinavgitin/output/profile-3d-contrib/profile-green.svg"/>
-    <img src="https://raw.githubusercontent.com/abhinavgitin/abhinavgitin/output/profile-3d-contrib/profile-night-view.svg" width="100%" alt="Three-dimensional visualization of Abhinav Puri's GitHub contributions."/>
-  </picture>
-</p>
-<!-- END 3D CONTRIB (trial) -->
 <p align="center">
   <a href="https://codolio.com/profile/abhinavpuri" target="_blank">
       <img src="https://raw.githubusercontent.com/abhinavgitin/abhinavgitin/output/assets/output/dsa-stats.svg" width="100%" alt="Linked data structures and algorithms performance summary showing Abhinav Puri's problem-solving statistics."/>
